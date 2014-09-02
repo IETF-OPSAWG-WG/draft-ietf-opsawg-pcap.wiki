@@ -5,5 +5,5 @@ Implementation | Language | Read | Write | Default | Comment
 [Wireshark](http://www.wireshark.org) | C | Yes | Yes | Yes (since 1.8) | --
 [libpcap](http://www.tcpdump.org) | C | Yes | No | No | Programs such as tcpdump using libpcap can thus read pcap-ng
 [NetworkMiner](http://sourceforge.net/projects/networkminer/) | .NET | Yes | ? | ? | --
-[Tracewrangler] (http://www.tracewrangler.com/) | Delphi | Yes | Yes | Yes | --
+[Tracewrangler] (http://www.tracewrangler.com/) | Delphi | Yes | Yes | Yes | File size for reading files is limited to 2GB at the moment
 [CommView](http://www.tamos.com/products/commview/) and [CommView for WiFi](http://www.tamos.com/products/commwifi/) | ? | Yes | Yes | No | --
