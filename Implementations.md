@@ -1,11 +1,31 @@
 This wiki tracks known implementations of pcapng. 
 
-Implementation | Language | Read | Write | Default | Comment
+Application | Language | Read | Write | Default | Comment
 --- | --- | --- | --- | --- | ---
-[Wireshark](http://www.wireshark.org) | C | Yes | Yes | Yes (since 1.8) | --
-[libpcap](http://www.tcpdump.org) | C | Yes | No [(Work in Progress)](http://www.mail-archive.com/tcpdump-workers@lists.tcpdump.org/msg07467.html)  | No | Programs such as tcpdump using libpcap can thus read pcap-ng
+[Wireshark](http://www.wireshark.org) | C | Yes | Yes | Yes (since 1.8) | Also includes tshark, mergecap, reordercap, editcap, capinfos
 [NetworkMiner](http://sourceforge.net/projects/networkminer/) | .NET | Yes | ? | ? | --
 [Tracewrangler] (http://www.tracewrangler.com/) | Delphi | Yes | Yes | Yes | File size for reading files is limited to 2GB at the moment
 [CommView](http://www.tamos.com/products/commview/) and [CommView for WiFi](http://www.tamos.com/products/commwifi/) | ? | Yes | Yes | No | --
 [CloudShark](https://appliance.cloudshark.org) | -- | Yes | Yes | Yes | Exports as pcapng
 [pcapfix](https://f00l.de/pcapfix/) | C | Yes | Yes | Yes | writes PCAPng when input file is PCAPng; otherwise PCAPng can be forced with a parameter
+[Corelatus GTH](https://github.com/matthiasl/Corelatus-GTH-example-code) | C, Erlang | No | Yes | Yes | --
+[NetworkMiner](http://www.netresec.com/?page=NetworkMiner) | Unknown | Yes | Unknown | Unknown | --
+[CapLoader](http://www.netresec.com/?page=CapLoader) | MS .NET | Yes | Yes | Unknown | --
+[pcapng.com](http://pcapng.com) | N/A | Yes | N/A | Yes | A web page to convert pcapng to pcap
+[thongs](https://github.com/M-a-z/thongs) | C | No | Yes | Yes | --
+[Apple's tcpdump](http://www.apple.com) | C | Yes | Yes | Yes? | Apple's variant of tcpdump/libpcap, under ADSL license
+[tcpreplay](http://tcpreplay.appneta.com) | C | Yes | No | No | Uses libpcap to read pcapng
+[pktdump](https://launchpad.net/pktdump) | Perl | Yes | No | --
+[scapy](https://github.com/phaethon/scapy) | Python3 | Yes | No | Yes | This is a fork of scapy, and only this fork handles pcapng
+[OmniPeek](https://www.savvius.com/products/network_monitoring/omnipeek_family) | Unknown | Yes | Yes | Unknown | --
+
+
+Library | Language | License | Read | Write | Comment
+--- | --- | --- | --- | --- | ---
+[libpcap](http://www.tcpdump.org) | C | Yes | No [(Work in Progress)](http://www.mail-archive.com/tcpdump-workers@lists.tcpdump.org/msg07467.html)  | Programs such as tcpdump using libpcap can thus read pcap-ng
+[rshk](https://github.com/rshk/python-pcapng) | Python | Apache | Yes | No | Yes | --
+[awalsh128](https://github.com/awalsh128/PcapngFile/) | C# | BSD | Yes | No | Yes | --
+[kornholi](https://github.com/kornholi/pcapng) | Rust | MIT | Yes | No | --
+[richo](https://github.com/richo/pcapng-rs) | Rust | MIT | Yes | No | --
+[akinaru](https://github.com/akinaru/pcapng-decoder-java) | Java | MIT | Yes | No | --
+[ryrychj](https://github.com/ryrychj/PcapngUtils) | C# | MIT | Yes | Yes | --
