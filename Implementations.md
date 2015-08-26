@@ -22,9 +22,9 @@ Application | Language | Read | Write | Default | Comment
 
 Library | Language | License | Read | Write | Comment
 --- | --- | --- | --- | --- | ---
-[libpcap](http://www.tcpdump.org) | C | Yes | No [(Work in Progress)](http://www.mail-archive.com/tcpdump-workers@lists.tcpdump.org/msg07467.html)  | Programs such as tcpdump using libpcap can thus read pcap-ng
-[rshk](https://github.com/rshk/python-pcapng) | Python | Apache | Yes | No | Yes | --
-[awalsh128](https://github.com/awalsh128/PcapngFile/) | C# | BSD | Yes | No | Yes | --
+[libpcap](http://www.tcpdump.org) | C | BSD | Yes | No [(Work in Progress)](http://www.mail-archive.com/tcpdump-workers@lists.tcpdump.org/msg07467.html)  | Programs such as tcpdump using libpcap can thus read pcap-ng
+[rshk](https://github.com/rshk/python-pcapng) | Python | Apache | Yes | No | --
+[awalsh128](https://github.com/awalsh128/PcapngFile/) | C# | BSD | Yes | No | --
 [kornholi](https://github.com/kornholi/pcapng) | Rust | MIT | Yes | No | --
 [richo](https://github.com/richo/pcapng-rs) | Rust | MIT | Yes | No | --
 [akinaru](https://github.com/akinaru/pcapng-decoder-java) | Java | MIT | Yes | No | --
