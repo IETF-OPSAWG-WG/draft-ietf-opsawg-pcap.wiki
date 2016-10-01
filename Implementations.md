@@ -13,7 +13,7 @@ Application | Language | Read | Write | Default | Comment
 [CapLoader](http://www.netresec.com/?page=CapLoader) | MS .NET | Yes | Yes | Unknown | --
 [pcapng.com](http://pcapng.com) | N/A | Yes | N/A | Yes | A web page to convert pcapng to pcap
 [thongs](https://github.com/M-a-z/thongs) | C | No | Yes | Yes | --
-[Apple's tcpdump](http://www.apple.com) | C | Yes | Yes | Yes? | Apple's variant of tcpdump/libpcap, under ADSL license
+[Apple's tcpdump](http://www.apple.com) | C | Yes | Yes | No | Apple's variant of tcpdump, using their variant of libpcap, which includes APSL-licensed code
 [tcpreplay](http://tcpreplay.appneta.com) | C | Yes | No | No | Uses libpcap to read pcapng
 [pktdump](https://launchpad.net/pktdump) | Perl | Yes | No | --
 [scapy](https://github.com/phaethon/scapy) | Python3 | Yes | No | Yes | This is a fork of scapy, and only this fork handles pcapng
@@ -23,6 +23,7 @@ Application | Language | Read | Write | Default | Comment
 Library | Language | License | Read | Write | Comment
 --- | --- | --- | --- | --- | ---
 [libpcap](http://www.tcpdump.org) | C | BSD | Yes | No [(Work in Progress)](http://www.mail-archive.com/tcpdump-workers@lists.tcpdump.org/msg07467.html)  | Programs such as tcpdump using libpcap can thus read pcap-ng
+[Apple's libpcap](http://www.apple.com) | C | BSD/APSL | Yes | Yes | Apple's variant of libpcap; their changes are under the APSL license
 [rshk](https://github.com/rshk/python-pcapng) | Python | Apache | Yes | No | --
 [awalsh128](https://github.com/awalsh128/PcapngFile/) | C# | BSD | Yes | No | --
 [kornholi](https://github.com/kornholi/pcapng) | Rust | MIT | Yes | No | --
