@@ -25,6 +25,7 @@ Library | Language | License | Read | Write | Comment
 --- | --- | --- | --- | --- | ---
 [libpcap](http://www.tcpdump.org) | C | BSD | Yes | No [(Work in Progress)](http://www.mail-archive.com/tcpdump-workers@lists.tcpdump.org/msg07467.html)  | Programs such as tcpdump using libpcap can thus read pcap-ng
 [Apple's libpcap](https://opensource.apple.com/source/libpcap/) | C | BSD/APSL | Yes | Yes | Apple's variant of libpcap; their changes are under the APSL license
+[ntar](https://www.winpcap.org/ntar/) | C | BSD | Yes | Yes | --
 [rshk](https://github.com/rshk/python-pcapng) | Python | Apache | Yes | No | --
 [awalsh128](https://github.com/awalsh128/PcapngFile/) | C# | BSD | Yes | No | --
 [kornholi](https://github.com/kornholi/pcapng) | Rust | MIT | Yes | No | --
