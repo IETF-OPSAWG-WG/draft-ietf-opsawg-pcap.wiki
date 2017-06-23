@@ -32,4 +32,4 @@ Library | Language | License | Read | Write | Comment
 [richo](https://github.com/richo/pcapng-rs) | Rust | MIT | Yes | No | --
 [akinaru](https://github.com/akinaru/pcapng-decoder-java) | Java | MIT | Yes | No | --
 [ryrychj](https://github.com/ryrychj/PcapngUtils) | C# | MIT | Yes | Yes | --
-[PcapPlusPlus](https://github.com/seladb/PcapPlusPlus) | C++ | --| Yes | Yes | --
+[PcapPlusPlus](https://github.com/seladb/PcapPlusPlus) | C++ | Unlicense | Yes | Yes | --
