@@ -33,3 +33,4 @@ Library | Language | License | Read | Write | Comment
 [akinaru](https://github.com/akinaru/pcapng-decoder-java) | Java | MIT | Yes | No | --
 [ryrychj](https://github.com/ryrychj/PcapngUtils) | C# | MIT | Yes | Yes | --
 [PcapPlusPlus](https://github.com/seladb/PcapPlusPlus) | C++ | Unlicense | Yes | Yes | --
+[LightPcapNg](https://github.com/rvelea/LightPcapNg) | C | MIT | Yes | Yes | --
