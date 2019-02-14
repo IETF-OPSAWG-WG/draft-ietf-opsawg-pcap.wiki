@@ -7,7 +7,7 @@ Application | Language | Read | Write | Default | Comment
 [Tracewrangler](http://www.tracewrangler.com/) | Delphi | Yes | Yes | Yes | File size for reading files is limited to 2GB at the moment
 [CommView](http://www.tamos.com/products/commview/) and [CommView for WiFi](http://www.tamos.com/products/commwifi/) | ? | Yes | Yes | No | --
 [CloudShark](https://appliance.cloudshark.org) | -- | Yes | Yes | Yes | Exports as pcapng
-[pcapfix](https://f00l.de/pcapfix/) | C | Yes | Yes | Yes | writes PCAPng when input file is PCAPng; otherwise PCAPng can be forced with a parameter
+[pcapfix](https://f00l.de/pcapfix/) | C | Yes | Yes | Yes | writes pcapng when input file is pcapng; otherwise pcapng can be forced with a parameter
 [Corelatus GTH](https://github.com/matthiasl/Corelatus-GTH-example-code) | C, Erlang | No | Yes | Yes | --
 [NetworkMiner](http://www.netresec.com/?page=NetworkMiner) | Unknown | Yes | Unknown | Unknown | --
 [CapLoader](http://www.netresec.com/?page=CapLoader) | MS .NET | Yes | Yes | Unknown | --
