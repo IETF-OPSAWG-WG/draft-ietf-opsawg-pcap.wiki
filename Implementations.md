@@ -34,3 +34,4 @@ Library | Language | License | Read | Write | Comment
 [ryrychj](https://github.com/ryrychj/PcapngUtils) | C# | MIT | Yes | Yes | --
 [PcapPlusPlus](https://github.com/seladb/PcapPlusPlus) | C++ | Unlicense | Yes | Yes | --
 [LightPcapNg](https://github.com/rvelea/LightPcapNg) | C | MIT | Yes | Yes | --
+[java-pcap](https://github.com/SiliconLabs/java_pcap_file_utilities) | Java | Apache 2.0 | Yes | Yes | Silicon Labs pcap and pcapng java library for their Network Analyzer.
