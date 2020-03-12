@@ -35,3 +35,4 @@ Library | Language | License | Read | Write | Comment
 [PcapPlusPlus](https://github.com/seladb/PcapPlusPlus) | C++ | Unlicense | Yes | Yes | --
 [LightPcapNg](https://github.com/rvelea/LightPcapNg) | C | MIT | Yes | Yes | --
 [java-pcap](https://github.com/SiliconLabs/java_pcap_file_utilities) | Java | Apache 2.0 | Yes | Yes | Silicon Labs pcap and pcapng java library for their Network Analyzer.
+[PackageSwiftPcapng](https://github.com/darrellroot/PackageSwiftPcapng) | Swift | MIT | Yes | No | Swift library to parse PCAP and PCAPNG files
