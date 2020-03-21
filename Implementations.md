@@ -1,5 +1,7 @@
 This wiki tracks known implementations of pcapng. 
 
+### Applications
+
 Application | Language | Read | Write | Default | Comment
 --- | --- | --- | --- | --- | ---
 [Wireshark](http://www.wireshark.org) | C | Yes | Yes | Yes (since 1.8) | Also includes tshark, mergecap, reordercap, editcap, capinfos
@@ -20,6 +22,7 @@ Application | Language | Read | Write | Default | Comment
 [scapy](https://github.com/phaethon/scapy) | Python3 | Yes | No | Yes | This is a fork of scapy, and only this fork handles pcapng
 [OmniPeek](https://www.savvius.com/products/network_monitoring/omnipeek_family) | Unknown | Yes | Yes | Unknown | --
 
+### Libraries
 
 Library | Language | License | Read | Write | Comment
 --- | --- | --- | --- | --- | ---
