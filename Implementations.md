@@ -19,7 +19,7 @@ Application | Language | Read | Write | Default | Comment
 [Apple's tcpdump](https://opensource.apple.com/source/tcpdump/) | C | Yes | Yes | No | Apple's variant of tcpdump, using their variant of libpcap, which includes APSL-licensed code, and provides (undocumented and unsupported) pcapng APIs, which tcpdump uses, so it's more capable than standard tcpdump with standard libpcap
 [tcpreplay](http://tcpreplay.appneta.com) | C | Yes | No | No | Uses libpcap to read pcapng, so support depends on libpcap support
 [pktdump](https://launchpad.net/pktdump) | Perl | Yes | No | --
-[scapy](https://github.com/phaethon/scapy) | Python3 | Yes | No | Yes | This is a fork of scapy, and only this fork handles pcapng
+[scapy](https://github.com/secdev/scapy) | Python3 | Yes | No | Yes | --
 [OmniPeek](https://www.savvius.com/products/network_monitoring/omnipeek_family) | Unknown | Yes | Yes | Unknown | --
 
 ### Libraries
