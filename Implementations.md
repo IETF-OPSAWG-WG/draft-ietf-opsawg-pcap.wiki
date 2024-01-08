@@ -21,7 +21,7 @@ Application | Language | Read | Write | Default | Comment
 [pktdump](https://launchpad.net/pktdump) | Perl | Yes | No | --
 [scapy](https://github.com/secdev/scapy) | Python3 | Yes | No | Yes | --
 [OmniPeek](https://www.savvius.com/products/network_monitoring/omnipeek_family) | Unknown | Yes | Yes | Unknown | --
-[hcxdumptool](https://github.com/ZerBea/hcxdumptool) | C | Yes | Yes | Yes (since 4.2.0) | penetration testing tool
+[hcxdumptool](https://github.com/ZerBea/hcxdumptool) | C | No | Yes | Yes (since 4.2.0) | penetration testing tool
 [hcxpcapngtool](https://github.com/ZerBea/hcxtools) | C | Yes | No | Yes (since 6.0.0) | conversion to formats hashcat and JtR understand
 
 ### Libraries
