@@ -13,7 +13,7 @@ Application | Language | Read | Write | Default | Comment
 [Corelatus GTH](https://github.com/matthiasl/Corelatus-GTH-example-code) | C, Erlang | No | Yes | Yes | --
 [NetworkMiner](http://www.netresec.com/?page=NetworkMiner) | Unknown | Yes | Unknown | Unknown | --
 [CapLoader](http://www.netresec.com/?page=CapLoader) | MS .NET | Yes | Yes | Unknown | --
-[pcapng.com](http://pcapng.com) | N/A | Yes | N/A | Yes | A web page to convert pcapng to pcap
+[pcapng.com](http://pcapng.com) | N/A | Yes | N/A | Yes | A web page to convert pcapng to pcap (no more since Nov 2022)
 [thongs](https://github.com/M-a-z/thongs) | C | No | Yes | Yes | --
 [tcpdump](http://www.tcpdump.org) | C | Yes | No | No | Uses libpcap to read pcapng, so support depends on libpcap support; currently, the libpcap API doesn't include explicit pcapng support, so only pcapng files in which all interfaces have the same link-layer type and snapshot length can be read, and all information that doesn't fit in a pcap file is discarded
 [Apple's tcpdump](https://opensource.apple.com/source/tcpdump/) | C | Yes | Yes | No | Apple's variant of tcpdump, using their variant of libpcap, which includes APSL-licensed code, and provides (undocumented and unsupported) pcapng APIs, which tcpdump uses, so it's more capable than standard tcpdump with standard libpcap
